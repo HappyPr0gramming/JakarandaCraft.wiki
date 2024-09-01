@@ -1,0 +1,1 @@
+The current version of the game (JakarandaCraft Terrain 1.2)consists of 5 blocks you can remove or place, along with 2 blocks that are used in the game mechanics. The Grass, Gold, Wood, Stone, and Bricks blocks are blocks you can break or place. The Damaged and Broken blocks appear when you attempt to break a block!
